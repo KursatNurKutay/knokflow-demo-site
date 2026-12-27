@@ -345,6 +345,40 @@ h3 {
   padding: 1.3rem;
 }
 
+.showroom-badge {
+  text-align: center;
+  margin-bottom: 1.1rem;
+}
+
+.showroom-badge .badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-primary-dark);
+  background: linear-gradient(135deg, var(--color-primary-soft), var(--color-bg-warm));
+  border: 1px solid var(--color-border);
+  padding: 0.38rem 0.95rem;
+  border-radius: 999px;
+}
+
+.showroom-badge h3 {
+  margin: 0.65rem 0 0.3rem;
+  font-size: 1.18rem;
+}
+
+.showroom-badge p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--color-ink-muted);
+  max-width: 36ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .visualizer-note {
   font-size: 0.78rem;
   color: var(--color-ink-muted);
